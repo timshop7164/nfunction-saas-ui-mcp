@@ -1,0 +1,17 @@
+{
+  "name": "nfunction-saas-ui-mcp",
+  "version": "0.1.0",
+  "description": "Read-only MCP server for SaaS UI block source, typed APIs, usage examples and theme tokens. No project checkout or AI model required.",
+  "type": "module",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/timshop7164/nfunction-saas-ui-mcp.git" },
+  "homepage": "https://github.com/timshop7164/nfunction-saas-ui-mcp#readme",
+  "bugs": { "url": "https://github.com/timshop7164/nfunction-saas-ui-mcp/issues" },
+  "bin": { "nfunction-saas-ui-mcp": "bin/cli.mjs" },
+  "files": ["bin/", "lib/", "data/", "README.md", "LICENSE", "THIRD-PARTY-NOTICES.md", "SHADCN-LICENSE.md"],
+  "engines": { "node": ">=22.13.0" },
+  "keywords": ["mcp", "model-context-protocol", "saas", "ui", "codex", "components"],
+  "scripts": { "start": "node bin/cli.mjs", "prepack": "node bin/cli.mjs --check" },
+  "dependencies": { "@modelcontextprotocol/sdk": "1.32.2", "ajv": "8.20.0" },
+  "publishConfig": { "access": "public", "registry": "https://registry.npmjs.org/" }
+}
