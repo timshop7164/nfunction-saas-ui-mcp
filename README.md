@@ -1,5 +1,27 @@
 # NFunction SaaS UI MCP
 
+## 수정 묶음 빠른 시작
+
+[npm 0.1.0-beta.3 시험판 바로가기](https://www.npmjs.com/package/nfunction-saas-ui-mcp/v/0.1.0-beta.3)
+
+Node.js 22.13 이상이 설치된 React·TypeScript·Tailwind v4 프로젝트 폴더에서 실행하세요.
+
+1. **시험판 설치**
+
+   `npm install nfunction-saas-ui-mcp@0.1.0-beta.3`
+2. **변경 파일 미리보기**
+
+   [공개 Registry](https://timshop7164.github.io/nfunction-saas-ui/)에서 원본 묶음을 받아 ChatGPT에 첨부하고 변경을 요청하세요. 돌려받은 전체 JSON을 프로젝트 폴더에 저장하고 아래 명령에서 실제 파일명을 사용하세요.
+
+   `npx nfunction-saas-ui-mcp@0.1.0-beta.3 apply-bundle "수정한.json"`
+3. **검토한 변경 적용**
+
+   미리보기에서 추가·변경·보존·충돌 파일을 확인하고 출력의 `review` 값으로 `REVIEW_CODE`를 바꿔 실행하세요.
+
+   `npx nfunction-saas-ui-mcp@0.1.0-beta.3 apply-bundle "수정한.json" --confirm REVIEW_CODE`
+
+미리보기는 파일을 변경하지 않습니다. 기존 수정과 충돌하면 적용이 중단됩니다. 적용에는 MCP 연결이 필요하지 않습니다.
+
 A read-only local MCP server providing SaaS UI block source, exported TypeScript
 APIs, working usage examples, sample JSON/schema and default theme tokens.
 MIT licensed; included third-party notices must be retained.
@@ -19,9 +41,7 @@ the 20 blocks; **use `list_items` to search the entire library**. Sources, examp
 JSON/schema data and shared support files are included. Common file contents are
 stored once with hash references to keep the package compact.
 
-Package name: `nfunction-saas-ui-mcp`, version `0.1.0`.
 Source and release archives: https://github.com/timshop7164/nfunction-saas-ui-mcp
-Check the npm registry for publication status before using a registry install.
 
 ## Requirements
 
@@ -39,7 +59,7 @@ source as data; it does not render components or install them into your project.
 Use the actual published name and pin its version. Example for Codex:
 
 ```sh
-codex mcp add saas_ui -- npx -y nfunction-saas-ui-mcp@0.1.0
+codex mcp add saas_ui -- npx -y nfunction-saas-ui-mcp@0.1.0-beta.3
 ```
 
 On Windows, use `npx.cmd` if the client cannot spawn `npx` directly:
@@ -49,7 +69,7 @@ On Windows, use `npx.cmd` if the client cannot spawn `npx` directly:
   "mcpServers": {
     "saas_ui": {
       "command": "npx.cmd",
-      "args": ["-y", "nfunction-saas-ui-mcp@0.1.0"]
+      "args": ["-y", "nfunction-saas-ui-mcp@0.1.0-beta.3"]
     }
   }
 }
